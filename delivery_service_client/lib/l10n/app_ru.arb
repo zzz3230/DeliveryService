@@ -1,0 +1,11 @@
+{
+  "hello": "Hello",
+  "login": "Login",
+  "logout": "Logout",
+  "shipment_no": "Посылка №{number}",
+  "@shipment_no": {
+    "placeholders": {
+      "number": {}
+    }
+  }
+}

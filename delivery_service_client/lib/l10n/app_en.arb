@@ -1,0 +1,12 @@
+{
+  "hello": "Hello",
+  "login": "Login",
+  "logout": "Logout",
+  "shipment_no": "Shipment no.{number}",
+  "@shipment_no": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "status": "Status"
+}
